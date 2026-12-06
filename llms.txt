@@ -1,0 +1,17 @@
+# Otis Powell
+
+> Otis Powell is a UK-based Python Data Engineer (Cannock, Staffordshire). Since January 2023 he has worked full-time on contract for TeraJoule Energy, building Python ETL pipelines, AWS S3 Parquet data stores, Streamlit dashboards and LLM tooling for energy-system modelling. He is open to remote UK roles in data engineering, data integration, analytics engineering and AI automation, permanent or contract, with an immediate start.
+
+Every skill on these pages is tied to the role or project where it was used. Facts match his CV and LinkedIn profile.
+
+## Profile
+
+- [Full profile (Markdown)](https://passportpowell.github.io/profile.md): experience, projects, skills with evidence, education
+- [JSON Resume](https://passportpowell.github.io/resume.json): the same facts in the jsonresume.org schema
+- [Web page](https://passportpowell.github.io/): human-readable version with schema.org Person data
+
+## Elsewhere
+
+- [GitHub](https://github.com/passportpowell): public code
+- [LinkedIn](https://www.linkedin.com/in/otispowell/)
+- [Freelance website](https://www.otispowell.co.uk): his separate small-business web and automation service

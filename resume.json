@@ -1,0 +1,213 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Otis Powell",
+    "label": "Python Data Engineer",
+    "email": "passportpowell@hotmail.com",
+    "url": "https://passportpowell.github.io/",
+    "summary": "UK-based Python Data Engineer. Since January 2023, full-time on contract for TeraJoule Energy, building Python ETL pipelines, AWS S3 Parquet data stores, Streamlit dashboards and LLM tooling for energy-system modelling. Before tech: 12 years running match-day stands at Birmingham City FC and two years in NHS logistics. Open to remote UK roles, permanent or contract, immediate start.",
+    "location": {
+      "city": "Cannock",
+      "region": "Staffordshire",
+      "countryCode": "GB"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "passportpowell",
+        "url": "https://github.com/passportpowell"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "otispowell",
+        "url": "https://www.linkedin.com/in/otispowell/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "TeraJoule Energy",
+      "position": "Python Developer and Data Engineer",
+      "location": "Remote",
+      "startDate": "2023-01",
+      "summary": "Contract, full-time.",
+      "highlights": [
+        "Python, PyArrow, boto3, AWS S3, Streamlit, Plotly: built the PLEXOS S3 Parquet Explorer and its ETL pipeline, turning 39 PLEXOS solution ZIP archives and 10,212 CSV files (30.8 GB) into 14,649 Parquet files (16.8 GB) on AWS S3 so the team can compare 24+ power-system scenarios.",
+        "Python, pandas, PyPSA, PLEXOS: built the Open-TYNDP PyPSA-to-PLEXOS conversion pipeline, translating 251 source loads across 8,736 hourly intervals (2030 and 2040 runs) with repeatable energy-balance reconciliation checks.",
+        "Python, pydantic, PostgreSQL, GitHub Actions, OpenAI/Assistant/Gemini APIs: co-built a team multi-assistant AI system and worked on the live AWS-hosted Joule Model platform and its LLM assistant.",
+        "n8n, Microsoft Graph/Outlook, Monday.com API, vector search: built a 35-node Outlook email assistant, a 28-node Monday.com task agent, an Outlook contact-sync workflow and a 38-node multi-project meeting RAG workflow.",
+        "Python, JavaScript, REST APIs: built an internal CRM and dashboard joining 7,000+ scored contacts, opportunities, tender searches and indexed documents.",
+        "JavaScript, Node.js, Vite, Three.js: built an interactive 3D view of a PLEXOS model (138 objects, 300 memberships) linked to charts of hourly inputs and outputs."
+      ]
+    },
+    {
+      "name": "University Hospitals Birmingham NHS Foundation Trust",
+      "position": "Logistics Assistant (Band 4); COVID Vaccination Administration",
+      "location": "Birmingham",
+      "startDate": "2021-01",
+      "endDate": "2023-01",
+      "highlights": [
+        "Cold-chain deliveries, picking, packing, replenishment and dispatch with accurate stock records.",
+        "Checked patient details and recorded screening answers at vaccination clinics."
+      ]
+    },
+    {
+      "name": "SNSG (Broadway Residences)",
+      "position": "Concierge and Facilities Support",
+      "location": "Birmingham",
+      "startDate": "2020-08",
+      "endDate": "2021-05",
+      "highlights": [
+        "Set up network equipment, diagnosed PC faults and supported residents."
+      ]
+    },
+    {
+      "name": "Birmingham City Football Club",
+      "position": "Stand Manager and Supervisor",
+      "location": "Birmingham",
+      "startDate": "2010-07",
+      "endDate": "2022-05",
+      "highlights": [
+        "Ran a stand on match days, coordinating supervisors and around 15-20 match-day staff.",
+        "Stock control and end-of-day cash reconciliation."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "EV vs ICE Intelligence Lab",
+      "startDate": "2026",
+      "url": "https://github.com/passportpowell/EV-vs-ICE-Intelligence-Lab-Full-Stack-AI-Data-Product",
+      "keywords": [
+        "Python",
+        "SQLite",
+        "Next.js",
+        "TypeScript",
+        "CI"
+      ],
+      "description": "Python and SQLite pipeline feeding a Next.js explorer comparing running costs and emissions of electric and petrol or diesel cars, tested in CI."
+    },
+    {
+      "name": "Job-search automation (personal)",
+      "startDate": "2026",
+      "keywords": [
+        "Python",
+        "Node.js",
+        "MCP",
+        "scheduled AI agents"
+      ],
+      "description": "Scheduled multi-assistant system that reads job alerts, checks original adverts, records every decision in a shared JSON tracker and writes ranked reports, coordinated across two machines with slot locks."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Python",
+      "keywords": [
+        "Main language at TeraJoule since 2023: ETL pipelines, validation, Streamlit apps, AI tools."
+      ]
+    },
+    {
+      "name": "SQL and PostgreSQL",
+      "keywords": [
+        "TeraJoule multi-assistant system; SQLite in the EV vs ICE project."
+      ]
+    },
+    {
+      "name": "AWS (S3, EC2)",
+      "keywords": [
+        "S3 Parquet store for the PLEXOS Explorer; hosted Joule Model platform."
+      ]
+    },
+    {
+      "name": "Parquet and PyArrow",
+      "keywords": [
+        "Turned 30.8 GB of CSV model output into 16.8 GB of Parquet."
+      ]
+    },
+    {
+      "name": "pandas and NumPy",
+      "keywords": [
+        "PyPSA-to-PLEXOS conversion and reconciliation checks."
+      ]
+    },
+    {
+      "name": "Streamlit and Plotly",
+      "keywords": [
+        "PLEXOS Explorer and Joule Model dashboards."
+      ]
+    },
+    {
+      "name": "LLM APIs (OpenAI, Assistant, Gemini)",
+      "keywords": [
+        "Joule Model assistant and the team AI system."
+      ]
+    },
+    {
+      "name": "MCP and RAG",
+      "keywords": [
+        "Meeting RAG with vector search at TeraJoule; MCP tools in personal automation."
+      ]
+    },
+    {
+      "name": "n8n and Microsoft Graph",
+      "keywords": [
+        "Outlook, contact-sync and Monday.com workflows at TeraJoule."
+      ]
+    },
+    {
+      "name": "CI/CD (GitHub Actions)",
+      "keywords": [
+        "pytest, Vitest and Playwright tests."
+      ]
+    },
+    {
+      "name": "TypeScript, JavaScript, React, Next.js",
+      "keywords": [
+        "EV vs ICE project and internal TeraJoule tools."
+      ]
+    },
+    {
+      "name": "Docker",
+      "keywords": [
+        "Docker Compose for running services; few Dockerfiles written."
+      ]
+    },
+    {
+      "name": "Boomi",
+      "keywords": [
+        "Certified Professional Integration Developer, April 2026 to April 2028."
+      ]
+    },
+    {
+      "name": "People and operations",
+      "keywords": [
+        "12 years leading match-day staff, stock and cash at Birmingham City FC; NHS cold-chain logistics."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Code Institute",
+      "studyType": "Diploma",
+      "area": "Full Stack Software Development (Predictive Analytics)",
+      "endDate": "2023-07"
+    },
+    {
+      "institution": "Birmingham City University",
+      "studyType": "Certificate of Higher Education (not a degree)",
+      "area": "Health Care Studies",
+      "endDate": "2013-09"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Boomi Professional Integration Developer",
+      "issuer": "Boomi",
+      "date": "2026-04"
+    }
+  ],
+  "meta": {
+    "lastModified": "2026-12-06",
+    "canonical": "https://passportpowell.github.io/resume.json"
+  }
+}
